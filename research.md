@@ -13,7 +13,7 @@ layout: default
 
 <div class="group">
 
-<p><a href="">Funnel-Aware Policy Learning for Online Experiments</a><br>
+<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7773519">Funnel-Aware Policy Learning for Online Experiments</a><br>
 Haozhe Xu, Kan Xu</p>
 
 <p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6959361">Uniformly Conservative Exploration in Reinforcement Learning</a><br>
